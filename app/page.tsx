@@ -21,7 +21,7 @@ export default function Dashboard() {
           transition={{ duration: 0.5 }}
           className="mb-8"
         >
-          <h1 className="text-3xl font-bold bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent mb-2">
+          <h1 className="text-3xl font-bold text-white drop-shadow-lg mb-2" style={{textShadow: '2px 2px 4px rgba(0,0,0,0.5)'}}>
             Welcome back, Rohit! 👋
           </h1>
           <p className="text-slate-700 font-medium">
